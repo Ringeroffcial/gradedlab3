@@ -1,0 +1,59 @@
+body {
+  background-color: #ccc;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  padding: 20px;
+}
+
+.inputbar .input input {
+  padding: 10px;
+  width: 200%;
+  max-width: 300px;
+  text-align: center;
+  border: 2px solid #000;
+  border-radius: 12px;
+  margin-right: 65px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.myul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 40px;
+  padding: 0;
+  list-style: none;
+}
+
+.myul li {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  display: block;
+  align-items: center;
+  justify-content: center;
+}
+
+.des{
+  font-size: 15px;
+  font-style: italic;
+  color: #1f5970;
+}
+.not-found{
+  color: darkred;
+  font-size: 20px;
+}
